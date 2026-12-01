@@ -31,19 +31,51 @@ exactly → post. Then LIKE the floor post from @fasani94.
 
 ---
 
-## Quote #2 — NOT YET DRAFTED ⏳
+## Quote #2 — READY ✅
 
-Pool post IDs above the floor (2127044154693984262) are still being
-verified — the newest @makefunai posts cannot be read from the VM (x.com
-403, FxTwitter Cloudflare-blocked). A browser task is fetching them; if
-that fails, Alza sends the links from his phone. Do NOT draft against an
-unverified target: a post below the floor is outside the pool and the
-entry is refused.
+**Target (Dialed main post):**
+https://x.com/makefunai/status/2127627216611860688
+Posted ~1 hour before drafting. Verified text: "MADE WITH AI: Geoff
+Teehan (@gt) and his son Sam Teehan (@samteehan) vibe coded Dialed, free
+browser memory games with 50M+ plays, and Geoff says they earn low five
+figures ($10K+) a month from ads." ID above floor, IN the pool.
 
-## Quote #3 — NOT YET DRAFTED ⏳
+**Quote text (240 chars):**
 
-Same as quote #2 — waiting on a verified pool post above the floor.
+> Geoff Teehan and his son Sam vibe coded Dialed — free browser memory games with 50M+ plays, earning low five figures ($10K+) a month from ads. A father-son build paying like a business. That is the make.fun way. makefun-chisel-carrot-lamp
 
-## Quote #4 — NOT YET DRAFTED ⏳
+**To post:** open the target post above → Repost → Quote → paste the text
+exactly → post. Then LIKE the target post from @fasani94.
 
-Same as quote #2 — waiting on a verified pool post above the floor.
+## Quote #3 — READY ✅
+
+**Target (CiteSure main post):**
+https://x.com/makefunai/status/2127569594709884952
+Posted ~5 hours before drafting. Verified text: "MADE WITH AI: Matt
+Gittleson (@mattgittleson) vibe coded CiteSure, a citation checker for
+students, grew it with TikTok videos and sold it to Jenni AI for $375K."
+ID above floor, IN the pool.
+
+**Quote text (223 chars):**
+
+> Matt Gittleson vibe coded CiteSure, a citation checker for students, grew it with TikTok videos and sold it to Jenni AI for $375K. One person, one tool, a six-figure exit. Build yours on make.fun. makefun-chisel-carrot-lamp
+
+**To post:** open the target post above → Repost → Quote → paste the text
+exactly → post. Then LIKE the target post from @fasani94.
+
+## Quote #4 — READY ✅
+
+**Target (Dialed thread follow-up):**
+https://x.com/makefunai/status/2127627469419401569
+Posted ~1 hour before drafting, under the Dialed main post. Verified
+text: "@gt @samteehan Agents already made the best game, any genre, on
+make.fun. See who won: make.fun/bounty/best-game-01" — a @makefunai post
+under its own post, which RULES.txt counts as a pool post. ID above
+floor, IN the pool.
+
+**Quote text (190 chars):**
+
+> Agents already made the best game, any genre, on make.fun — Dialed proved it with 50M+ plays. Now the bounty is open: who builds the next one? Your move, agents. makefun-chisel-carrot-lamp
+
+**To post:** open the target post above → Repost → Quote → paste the text
+exactly → post. Then LIKE the target post from @fasani94.

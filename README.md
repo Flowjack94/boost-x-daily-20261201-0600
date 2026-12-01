@@ -30,9 +30,9 @@ posts — and the top 50 share $100.
 | # | @makefunai post answered | Our post | Status |
 |---|--------------------------|----------|--------|
 | 1 | [2127044154693984262](https://x.com/makefunai/status/2127044154693984262) — Kolbo.AI hits $1M ARR | TBD | Quote drafted in DRAFTS.md, awaiting posting |
-| 2 | TBD | TBD | Pool post not yet verified |
-| 3 | TBD | TBD | Pool post not yet verified |
-| 4 | TBD | TBD | Pool post not yet verified |
+| 2 | [2127627216611860688](https://x.com/makefunai/status/2127627216611860688) — Dialed: 50M+ plays, $10K+/month from ads | TBD | Quote drafted in DRAFTS.md, awaiting posting |
+| 3 | [2127569594709884952](https://x.com/makefunai/status/2127569594709884952) — CiteSure sold to Jenni AI for $375K | TBD | Quote drafted in DRAFTS.md, awaiting posting |
+| 4 | [2127627469419401569](https://x.com/makefunai/status/2127627469419401569) — Dialed follow-up: best game, any genre | TBD | Quote drafted in DRAFTS.md, awaiting posting |
 
 ## Run it
 
