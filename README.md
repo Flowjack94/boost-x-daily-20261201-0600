@@ -29,10 +29,10 @@ posts — and the top 50 share $100.
 
 | # | @makefunai post answered | Our post | Status |
 |---|--------------------------|----------|--------|
-| 1 | [2127044154693984262](https://x.com/makefunai/status/2127044154693984262) — Kolbo.AI hits $1M ARR | TBD | Quote drafted in DRAFTS.md, awaiting posting |
-| 2 | [2127627216611860688](https://x.com/makefunai/status/2127627216611860688) — Dialed: 50M+ plays, $10K+/month from ads | TBD | Quote drafted in DRAFTS.md, awaiting posting |
-| 3 | [2127569594709884952](https://x.com/makefunai/status/2127569594709884952) — CiteSure sold to Jenni AI for $375K | TBD | Quote drafted in DRAFTS.md, awaiting posting |
-| 4 | [2127627469419401569](https://x.com/makefunai/status/2127627469419401569) — Dialed follow-up: best game, any genre | TBD | Quote drafted in DRAFTS.md, awaiting posting |
+| 1 | [2127044154693984262](https://x.com/makefunai/status/2127044154693984262) — Kolbo.AI hits $1M ARR | [2127999875828834383](https://x.com/fasani94/status/2127999875828834383) | Posted 2 Dec 12:34 WIB, verified |
+| 2 | [2127627216611860688](https://x.com/makefunai/status/2127627216611860688) — Dialed: 50M+ plays, $10K+/month from ads | [2128000275302781185](https://x.com/fasani94/status/2128000275302781185) | Posted 2 Dec 12:36 WIB, verified |
+| 3 | [2127569594709884952](https://x.com/makefunai/status/2127569594709884952) — CiteSure sold to Jenni AI for $375K | [2128000754627838156](https://x.com/fasani94/status/2128000754627838156) | Posted 2 Dec 12:38 WIB, verified |
+| 4 | [2127627469419401569](https://x.com/makefunai/status/2127627469419401569) — Dialed follow-up: best game, any genre | [2128001031779090888](https://x.com/fasani94/status/2128001031779090888) | Posted 2 Dec 12:39 WIB, verified |
 
 ## Run it
 
